@@ -81,7 +81,7 @@ Stores every ticket reservation made by a user for an event, linking users and e
 
 ## ERD
 
-- EventHive Database ERD: https://tinyurl.com
+- EventHive Database ERD: https://tinyurl.com/upcf53z2
 
 ---
 
