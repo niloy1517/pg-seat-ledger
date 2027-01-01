@@ -122,7 +122,7 @@ All four reporting queries are placed in `queries.sql` in order, with each query
 
 ## Viva Video
 
-- Watch Viva Presentation: `<Replace with your public/unlisted Google Drive or YouTube link>`
+- Watch Viva Presentation: `https://drive.google.com/drive/folders/1LUWU4kpkRLdhYAKvdhBWStmez2iQVq1S`
 
 ---
 
